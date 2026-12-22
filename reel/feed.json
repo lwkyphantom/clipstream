@@ -1,0 +1,29 @@
+{
+ "items": [
+  {
+   "id": "morning",
+   "title": "Good morning, forest",
+   "by": "Big Buck Bunny",
+   "sec": 9,
+   "url": "https://raw.githubusercontent.com/lwkyphantom/clipstream/main/reel/morning.zv",
+   "thumb": "https://raw.githubusercontent.com/lwkyphantom/clipstream/main/reel/morning.img"
+  },
+  {
+   "id": "alley",
+   "title": "Lost in the alleys",
+   "by": "Sintel",
+   "sec": 9,
+   "url": "https://raw.githubusercontent.com/lwkyphantom/clipstream/main/reel/alley.zv",
+   "thumb": "https://raw.githubusercontent.com/lwkyphantom/clipstream/main/reel/alley.img"
+  },
+  {
+   "id": "dragon",
+   "title": "A baby dragon",
+   "by": "Sintel",
+   "sec": 7,
+   "url": "https://raw.githubusercontent.com/lwkyphantom/clipstream/main/reel/dragon.zv",
+   "thumb": "https://raw.githubusercontent.com/lwkyphantom/clipstream/main/reel/dragon.img"
+  }
+ ],
+ "credits": "Big Buck Bunny (c) 2008 Blender Foundation / www.bigbuckbunny.org and Sintel (c) Blender Foundation / www.sintel.org, both CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Cut and re-encoded."
+}
